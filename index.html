@@ -5,11 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>O Subúrbio :: Mapa do Térreo</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+        /* (Mantenha todos os estilos iguais ao seu código anterior) */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
             background-color: #000000;
             background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><rect width="100" height="100" fill="black"/><circle cx="50" cy="50" r="1.5" fill="%23330000"/><circle cx="20" cy="80" r="1" fill="%23330000"/><circle cx="80" cy="20" r="1" fill="%23330000"/></svg>');
@@ -19,201 +16,47 @@
             margin: 0;
             padding: 20px;
         }
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            background-color: #0a0a0a;
-            border: 2px solid #cc0000;
-            padding: 20px;
-            box-shadow: 0 0 8px #cc0000;
-        }
-        h1 {
-            color: #ff3333;
-            text-shadow: 0 0 3px #cc0000;
-            border-bottom: 2px solid #cc0000;
-            padding-bottom: 8px;
-            font-size: 26px;
-            letter-spacing: 2px;
-            cursor: pointer;
-        }
-        .nav {
-            text-align: center;
-            margin-bottom: 20px;
-            word-spacing: 20px;
-            border-bottom: 1px solid #cc0000;
-            padding-bottom: 10px;
-        }
-        .nav a {
-            color: #cc0000;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 16px;
-        }
-        .nav a:hover {
-            background-color: #cc0000;
-            color: #000;
-            padding: 2px 4px;
-        }
-        .tab-container {
-            display: flex;
-            gap: 2px;
-            margin-bottom: 20px;
-            border-bottom: 1px solid #660000;
-        }
-        .tab {
-            background: #050505;
-            border: 1px solid #990000;
-            border-bottom: none;
-            padding: 8px 16px;
-            cursor: pointer;
-            color: #cc0000;
-        }
-        .tab.active {
-            background: #1a0000;
-            color: #ff6666;
-            border-bottom: 1px solid #0a0a0a;
-            margin-bottom: -1px;
-        }
-        .tab.disabled {
-            opacity: 0.5;
-            cursor: not-allowed;
-            filter: grayscale(0.3);
-        }
-        .tab-content {
-            display: none;
-        }
-        .tab-content.active {
-            display: block;
-        }
-        .map-editor {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 20px;
-        }
-        .map-canvas {
-            flex: 2;
-            min-width: 500px;
-            background: #000;
-            border: 1px solid #cc0000;
-        }
-        canvas {
-            display: block;
-            margin: 0 auto;
-            background: #0a0a0a;
-            cursor: crosshair;
-        }
-        .editor-panel {
-            flex: 1;
-            min-width: 280px;
-            background: #050505;
-            border: 1px solid #660000;
-            padding: 10px;
-            max-height: 550px;
-            overflow-y: auto;
-        }
-        .editor-panel h3 {
-            margin-top: 0;
-            border-bottom: 1px solid #cc0000;
-            padding-bottom: 5px;
-        }
-        .grupo-item {
-            background: #0c0c0c;
-            border-left: 4px solid var(--cor);
-            margin: 8px 0;
-            padding: 6px;
-        }
-        .grupo-nome {
-            font-weight: bold;
-            color: #ff8888;
-            cursor: pointer;
-        }
-        .membro-item {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            margin: 5px 0;
-            background: #1a1a1a;
-            padding: 4px;
-            border-radius: 2px;
-        }
-        .membro-foto {
-            width: 30px;
-            height: 30px;
-            background: #000;
-            border: 1px solid #990000;
-            object-fit: cover;
-        }
-        .membro-nome {
-            flex: 1;
-            font-size: 12px;
-        }
-        button {
-            background: #000;
-            border: 1px solid #cc0000;
-            color: #cc0000;
-            font-family: monospace;
-            padding: 4px 8px;
-            cursor: pointer;
-            margin: 2px;
-        }
-        button:hover {
-            background: #cc0000;
-            color: #000;
-        }
-        input, select {
-            background: #111;
-            border: 1px solid #660000;
-            color: #cc0000;
-            font-family: monospace;
-            padding: 4px;
-            width: 100%;
-            margin-bottom: 6px;
-        }
-        .flex-row {
-            display: flex;
-            gap: 6px;
-            align-items: center;
-            flex-wrap: wrap;
-        }
-        .cor-preview {
-            width: 24px;
-            height: 24px;
-            border: 1px solid #990000;
-        }
-        .mestre-panel {
-            margin-top: 15px;
-            padding: 8px;
-            background: #110000;
-            border: 1px solid #990000;
-            display: none;
-        }
-        footer {
-            text-align: center;
-            margin-top: 20px;
-            font-size: 11px;
-            color: #993333;
-            border-top: 1px solid #660000;
-            padding-top: 10px;
-        }
-        hr {
-            border-color: #330000;
-        }
+        .container { max-width: 1200px; margin: 0 auto; background-color: #0a0a0a; border: 2px solid #cc0000; padding: 20px; box-shadow: 0 0 8px #cc0000; }
+        h1 { color: #ff3333; text-shadow: 0 0 3px #cc0000; border-bottom: 2px solid #cc0000; padding-bottom: 8px; font-size: 26px; letter-spacing: 2px; cursor: pointer; }
+        .nav { text-align: center; margin-bottom: 20px; word-spacing: 20px; border-bottom: 1px solid #cc0000; padding-bottom: 10px; }
+        .nav a { color: #cc0000; text-decoration: none; font-weight: bold; font-size: 16px; }
+        .nav a:hover { background-color: #cc0000; color: #000; padding: 2px 4px; }
+        .tab-container { display: flex; gap: 2px; margin-bottom: 20px; border-bottom: 1px solid #660000; }
+        .tab { background: #050505; border: 1px solid #990000; border-bottom: none; padding: 8px 16px; cursor: pointer; color: #cc0000; }
+        .tab.active { background: #1a0000; color: #ff6666; border-bottom: 1px solid #0a0a0a; margin-bottom: -1px; }
+        .tab.disabled { opacity: 0.5; cursor: not-allowed; filter: grayscale(0.3); }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+        .map-editor { display: flex; flex-wrap: wrap; gap: 20px; }
+        .map-canvas { flex: 2; min-width: 500px; background: #000; border: 1px solid #cc0000; }
+        canvas { display: block; margin: 0 auto; background: #0a0a0a; cursor: crosshair; }
+        .editor-panel { flex: 1; min-width: 280px; background: #050505; border: 1px solid #660000; padding: 10px; max-height: 550px; overflow-y: auto; }
+        .editor-panel h3 { margin-top: 0; border-bottom: 1px solid #cc0000; padding-bottom: 5px; }
+        .grupo-item { background: #0c0c0c; border-left: 4px solid var(--cor); margin: 8px 0; padding: 6px; }
+        .grupo-nome { font-weight: bold; color: #ff8888; cursor: pointer; }
+        .membro-item { display: flex; align-items: center; gap: 8px; margin: 5px 0; background: #1a1a1a; padding: 4px; border-radius: 2px; }
+        .membro-foto { width: 30px; height: 30px; background: #000; border: 1px solid #990000; object-fit: cover; }
+        .membro-nome { flex: 1; font-size: 12px; }
+        button { background: #000; border: 1px solid #cc0000; color: #cc0000; font-family: monospace; padding: 4px 8px; cursor: pointer; margin: 2px; }
+        button:hover { background: #cc0000; color: #000; }
+        input, select { background: #111; border: 1px solid #660000; color: #cc0000; font-family: monospace; padding: 4px; width: 100%; margin-bottom: 6px; }
+        .flex-row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+        .cor-preview { width: 24px; height: 24px; border: 1px solid #990000; }
+        .mestre-panel { margin-top: 15px; padding: 8px; background: #110000; border: 1px solid #990000; display: none; }
+        footer { text-align: center; margin-top: 20px; font-size: 11px; color: #993333; border-top: 1px solid #660000; padding-top: 10px; }
+        hr { border-color: #330000; }
+        .status-msg { font-size: 11px; color: #886666; margin-top: 5px; text-align: center; }
     </style>
 </head>
 <body>
 <div class="container">
     <div class="nav">
-        <a href="#">★ HOME</a> | 
-        <a href="#">► PLANO</a> | 
-        <a href="#">■ MEMBROS</a> | 
-        <a href="#">✪ GUESTBOOK</a> |
-        <a href="#">✯ MAPA</a>
+        <a href="#">★ HOME</a> | <a href="#">► PLANO</a> | <a href="#">■ MEMBROS</a> | <a href="#">✪ GUESTBOOK</a> | <a href="#">✯ MAPA</a>
     </div>
     <h1 id="tituloPrincipal">O S U B Ú R B I O</h1>
     <div style="font-size: 12px; color: #b33; margin-bottom: 15px;">✦ mapa interativo do térreo ✦</div>
 
-    <!-- Abas (apenas térreo ativa) -->
-    <div class="tab-container" id="tabContainer">
+    <div class="tab-container">
         <div class="tab active" data-tab="terreo">TÉRREO</div>
         <div class="tab disabled" data-tab="1">??????</div>
         <div class="tab disabled" data-tab="2">??????</div>
@@ -226,7 +69,7 @@
         <div class="map-editor">
             <div class="map-canvas">
                 <canvas id="mapCanvas" width="700" height="550" style="width:100%; height:auto; max-width:700px; border:1px solid #cc0000;"></canvas>
-                <div style="margin-top: 8px; font-size:12px; color:#886666;">✦ Clique em uma sala para adicionar um ponto do grupo selecionado. Clique em um ponto para removê-lo.</div>
+                <div class="status-msg" id="statusMsg">✦ pronto ✦</div>
             </div>
             <div class="editor-panel">
                 <h3>✪ EDITOR DE GRUPOS</h3>
@@ -248,7 +91,6 @@
         </div>
     </div>
 
-    <!-- Painel do mestre (clique 5x no título) -->
     <div id="mestrePanel" class="mestre-panel">
         <h3 style="margin:0 0 5px;">⚙️ CONTROLE DO MESTRE</h3>
         <label style="display:flex; align-items:center; gap:8px;">
@@ -257,24 +99,24 @@
         <small style="color:#886666;">✦ Quando marcado, os nomes das salas desaparecem do mapa (global).</small>
     </div>
 
-    <footer>
-        ★ O Subúrbio - mapa colaborativo ★ | v.3.0
-    </footer>
+    <footer>★ O Subúrbio - mapa colaborativo ★ | v.4.0</footer>
 </div>
 
 <script>
-    // ========== URL DO SEU APPS SCRIPT (configurado) ==========
+    // ========== SEU URL DO APPS SCRIPT ==========
     const URL_APP_SCRIPT = 'https://script.google.com/macros/s/AKfycbwmNTvgwd2L3PJTpmLxZixT-RexQRkc5fH4hq1qVaXUQ3kiCySBu7C-lITRphQSbZ75/exec';
     
-    // Estado global
+    // Estado
     let grupos = [];
     let membros = [];
     let pontos = [];
     let ocultarNomes = false;
     let selectedGroupId = null;
     let nextGrupoId = 1;
+    let salvando = false;      // Evita múltiplos salvamentos simultâneos
+    let modificacaoLocal = false; // Indica se houve mudança local não salva
 
-    // Definição das salas e conexões (fixas)
+    // Definição das salas
     const salas = [
         { id: 0, nome: "Saguão", x: 50, y: 50, w: 100, h: 80, tipo: "media" },
         { id: 1, nome: "Corredor Leste", x: 180, y: 50, w: 120, h: 80, tipo: "media" },
@@ -287,72 +129,93 @@
     ];
     const conexoes = [[0,1],[1,2],[2,3],[0,4],[0,5],[1,6],[2,7],[3,7]];
 
-    // Canvas
     const canvas = document.getElementById('mapCanvas');
     const ctx = canvas.getContext('2d');
+    const statusMsg = document.getElementById('statusMsg');
 
-    // ========== FUNÇÕES DE SINCRONIZAÇÃO ==========
+    // ========== SALVAR TUDO NO SERVIDOR ==========
     async function salvarTudo() {
+        if (salvando) return;
+        salvando = true;
+        statusMsg.innerText = "✦ salvando... ✦";
         try {
-            // Salvar grupos
+            // Enviar grupos
             await fetch(URL_APP_SCRIPT, {
                 method: 'POST',
                 mode: 'no-cors',
                 body: JSON.stringify({ action: "setGrupos", grupos: grupos.map(g => ({ id: g.id, nome: g.nome, cor: g.cor })) })
             });
-            // Salvar membros
             await fetch(URL_APP_SCRIPT, {
                 method: 'POST',
                 mode: 'no-cors',
                 body: JSON.stringify({ action: "setMembros", membros: membros })
             });
-            // Salvar pontos
             await fetch(URL_APP_SCRIPT, {
                 method: 'POST',
                 mode: 'no-cors',
                 body: JSON.stringify({ action: "setPontos", pontos: pontos.map(p => ({ salaId: p.salaId, x: p.x, y: p.y, cor: p.cor, texto: p.texto, grupoId: p.grupoId })) })
             });
-            // Salvar configuração de ocultar nomes
             await fetch(URL_APP_SCRIPT, {
                 method: 'POST',
                 mode: 'no-cors',
                 body: JSON.stringify({ action: "setOcultar", ocultar: ocultarNomes })
             });
-        } catch(e) { console.error("Erro ao salvar", e); }
+            modificacaoLocal = false;
+            statusMsg.innerText = "✦ salvo! ✦";
+            setTimeout(() => { if (!modificacaoLocal) statusMsg.innerText = "✦ pronto ✦"; }, 1500);
+        } catch (e) {
+            console.error(e);
+            statusMsg.innerText = "✖ erro ao salvar ✖";
+        } finally {
+            salvando = false;
+        }
     }
 
+    // Agendador de salvamento (evita muitos envios)
+    let saveTimeout;
+    function scheduleSave() {
+        modificacaoLocal = true;
+        clearTimeout(saveTimeout);
+        saveTimeout = setTimeout(salvarTudo, 800);
+    }
+
+    // ========== CARREGAR DO SERVIDOR (sem sobrescrever mudanças locais pendentes) ==========
     async function carregarDoServidor() {
+        if (salvando || modificacaoLocal) {
+            // Se houver alteração local não salva, não recarrega para não perder dados
+            return;
+        }
         try {
             const response = await fetch(URL_APP_SCRIPT);
             const data = await response.json();
-            grupos = data.grupos || [];
-            membros = data.membros || [];
-            pontos = data.pontos || [];
-            ocultarNomes = data.ocultarNomes || false;
-            document.getElementById('toggleNomesSalas').checked = ocultarNomes;
+            // Atualiza apenas se os dados vierem completos
+            if (data.grupos !== undefined) grupos = data.grupos;
+            if (data.membros !== undefined) membros = data.membros;
+            if (data.pontos !== undefined) pontos = data.pontos;
+            if (data.ocultarNomes !== undefined) ocultarNomes = data.ocultarNomes;
+            
             // Ajustar nextGrupoId
             if (grupos.length) nextGrupoId = Math.max(...grupos.map(g=>g.id)) + 1;
+            // Sincronizar checkbox
+            document.getElementById('toggleNomesSalas').checked = ocultarNomes;
+            
             atualizarListaGrupos();
             desenharMapa();
-        } catch(e) { console.error("Erro ao carregar", e); }
+            statusMsg.innerText = "✦ atualizado ✦";
+            setTimeout(() => { if (!modificacaoLocal) statusMsg.innerText = "✦ pronto ✦"; }, 1000);
+        } catch (e) {
+            console.error("Erro ao carregar", e);
+        }
     }
 
-    let saveTimeout;
-    function scheduleSave() {
-        clearTimeout(saveTimeout);
-        saveTimeout = setTimeout(salvarTudo, 500);
-    }
-
-    // ========== DESENHO DO MAPA ==========
+    // ========== DESENHO ==========
     function desenharMapa() {
         ctx.clearRect(0, 0, canvas.width, canvas.height);
-        // Grid
         ctx.strokeStyle = "#330000";
         for (let i = 0; i < canvas.width; i += 20) {
             ctx.beginPath(); ctx.moveTo(i, 0); ctx.lineTo(i, canvas.height); ctx.stroke();
             ctx.beginPath(); ctx.moveTo(0, i); ctx.lineTo(canvas.width, i); ctx.stroke();
         }
-        // Corredores
         ctx.beginPath();
         ctx.strokeStyle = "#cc6666";
         ctx.setLineDash([5, 5]);
@@ -367,7 +230,6 @@
             }
         });
         ctx.setLineDash([]);
-        // Salas
         salas.forEach(sala => {
             ctx.fillStyle = "#0a0a0a";
             ctx.fillRect(sala.x, sala.y, sala.w, sala.h);
@@ -377,13 +239,9 @@
                 ctx.fillStyle = "#aa5555";
                 ctx.font = "10px monospace";
                 ctx.fillText(sala.nome, sala.x+5, sala.y+15);
-                if (sala.tipo === "pequena") {
-                    ctx.fillStyle = "#886666";
-                    ctx.fillText("(pequeno)", sala.x+5, sala.y+28);
-                }
+                if (sala.tipo === "pequena") ctx.fillText("(pequeno)", sala.x+5, sala.y+28);
             }
         });
-        // Pontos
         pontos.forEach(p => {
             ctx.beginPath();
             ctx.arc(p.x, p.y, 8, 0, 2*Math.PI);
@@ -397,24 +255,17 @@
         });
     }
 
-    function getSalaFromClick(mouseX, mouseY) {
-        for (let sala of salas) {
-            if (mouseX >= sala.x && mouseX <= sala.x+sala.w && mouseY >= sala.y && mouseY <= sala.y+sala.h)
-                return sala;
-        }
-        return null;
+    function getSalaFromClick(mx, my) {
+        return salas.find(s => mx >= s.x && mx <= s.x+s.w && my >= s.y && my <= s.y+s.h);
     }
 
-    function removerPontoPorClique(mouseX, mouseY) {
-        for (let i = 0; i < pontos.length; i++) {
-            const p = pontos[i];
-            const dx = p.x - mouseX, dy = p.y - mouseY;
-            if (Math.sqrt(dx*dx + dy*dy) < 10) {
-                pontos.splice(i,1);
-                desenharMapa();
-                scheduleSave();
-                return true;
-            }
+    function removerPontoPorClique(mx, my) {
+        const idx = pontos.findIndex(p => Math.hypot(p.x - mx, p.y - my) < 10);
+        if (idx !== -1) {
+            pontos.splice(idx, 1);
+            desenharMapa();
+            scheduleSave();
+            return true;
         }
         return false;
     }
@@ -427,17 +278,15 @@
         let my = (e.clientY - rect.top) * scaleY;
         if (removerPontoPorClique(mx, my)) return;
         const sala = getSalaFromClick(mx, my);
-        if (!sala) { alert("✦ Clique dentro de uma sala."); return; }
+        if (!sala) { alert("Clique dentro de uma sala."); return; }
         const grupo = grupos.find(g => g.id === selectedGroupId);
-        if (!grupo) { alert("✪ Selecione um grupo primeiro."); return; }
+        if (!grupo) { alert("Selecione um grupo."); return; }
         const membrosGrupo = membros.filter(m => m.grupoId === grupo.id);
-        if (membrosGrupo.length === 0) { alert("✦ Este grupo não tem membros. Adicione membros primeiro."); return; }
+        if (membrosGrupo.length === 0) { alert("Adicione membros ao grupo."); return; }
         let menu = "Selecione o membro:\n";
-        membrosGrupo.forEach((m, idx) => menu += `${idx+1} - ${m.nome}\n`);
-        let escolha = prompt(menu);
-        if (!escolha) return;
-        let idx = parseInt(escolha)-1;
-        if (isNaN(idx) || idx<0 || idx>=membrosGrupo.length) return;
+        membrosGrupo.forEach((m, i) => menu += `${i+1} - ${m.nome}\n`);
+        let idx = parseInt(prompt(menu)) - 1;
+        if (isNaN(idx) || idx < 0 || idx >= membrosGrupo.length) return;
         const membro = membrosGrupo[idx];
         const centerX = sala.x + sala.w/2;
         const centerY = sala.y + sala.h/2;
@@ -449,7 +298,7 @@
         scheduleSave();
     });
 
-    // ========== GERENCIAMENTO DE GRUPOS E MEMBROS ==========
+    // ========== INTERFACE DE GRUPOS ==========
     function atualizarListaGrupos() {
         const container = document.getElementById('listaGrupos');
         container.innerHTML = '';
@@ -470,27 +319,27 @@
             div.appendChild(header);
             const membrosGrupo = membros.filter(m => m.grupoId === grupo.id);
             membrosGrupo.forEach((membro, idx) => {
-                const membroDiv = document.createElement('div');
-                membroDiv.className = 'membro-item';
+                const row = document.createElement('div');
+                row.className = 'membro-item';
                 const img = document.createElement('img');
                 img.className = 'membro-foto';
                 img.src = membro.foto || 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30"%3E%3Crect width="30" height="30" fill="%23330000"/%3E%3Ctext x="5" y="20" fill="%23cc0000" font-size="12"%3E?%3C/text%3E%3C/svg%3E';
                 const nomeSpan = document.createElement('span');
                 nomeSpan.className = 'membro-nome';
                 nomeSpan.innerText = membro.nome;
-                const removeBtn = document.createElement('button');
-                removeBtn.innerText = '✖';
-                removeBtn.onclick = (e) => {
+                const delBtn = document.createElement('button');
+                delBtn.innerText = '✖';
+                delBtn.onclick = (e) => {
                     e.stopPropagation();
-                    const idxMembro = membros.findIndex(m => m.grupoId === grupo.id && m.nome === membro.nome);
-                    if (idxMembro !== -1) membros.splice(idxMembro,1);
+                    const idxM = membros.findIndex(m => m.grupoId === grupo.id && m.nome === membro.nome);
+                    if (idxM !== -1) membros.splice(idxM, 1);
                     pontos = pontos.filter(p => !(p.grupoId === grupo.id && p.texto === membro.nome));
                     atualizarListaGrupos();
                     desenharMapa();
                     scheduleSave();
                 };
-                membroDiv.appendChild(img); membroDiv.appendChild(nomeSpan); membroDiv.appendChild(removeBtn);
-                div.appendChild(membroDiv);
+                row.appendChild(img); row.appendChild(nomeSpan); row.appendChild(delBtn);
+                div.appendChild(row);
             });
             const addBtn = document.createElement('button');
             addBtn.innerText = '+ Adicionar membro';
@@ -503,6 +352,9 @@
                 if (confirm("Usar URL de imagem? (OK=URL, Cancelar=upload)")) {
                     const url = prompt("URL da imagem:");
                     if (url) foto = url;
+                    membros.push({ grupoId: grupo.id, nome: nomeMembro, foto: foto });
+                    atualizarListaGrupos();
+                    scheduleSave();
                 } else {
                     const inputFile = document.createElement('input');
                     inputFile.type = 'file';
@@ -524,11 +376,7 @@
                         }
                     };
                     inputFile.click();
-                    return;
                 }
-                membros.push({ grupoId: grupo.id, nome: nomeMembro, foto: foto });
-                atualizarListaGrupos();
-                scheduleSave();
             };
             div.appendChild(addBtn);
             container.appendChild(div);
@@ -539,23 +387,22 @@
     document.getElementById('btnAddGrupo').addEventListener('click', () => {
         const nome = document.getElementById('grupoNome').value.trim();
         const cor = document.getElementById('grupoCor').value;
-        if (!nome) { alert("✦ Digite o nome do grupo."); return; }
+        if (!nome) { alert("Digite o nome do grupo."); return; }
         const newId = nextGrupoId++;
-        grupos.push({ id: newId, nome: nome, cor: cor });
-        if (selectedGroupId === null) selectedGroupId = newId;
+        grupos.push({ id: newId, nome, cor });
+        if (!selectedGroupId) selectedGroupId = newId;
         atualizarListaGrupos();
         scheduleSave();
         document.getElementById('grupoNome').value = '';
     });
 
     document.getElementById('btnDesfazerGrupo').addEventListener('click', () => {
-        if (selectedGroupId === null) { alert("✪ Nenhum grupo selecionado."); return; }
-        if (confirm("Remover este grupo e todos os seus pontos do mapa?")) {
+        if (!selectedGroupId) { alert("Selecione um grupo."); return; }
+        if (confirm("Remover grupo e todos os seus pontos?")) {
             grupos = grupos.filter(g => g.id !== selectedGroupId);
             membros = membros.filter(m => m.grupoId !== selectedGroupId);
             pontos = pontos.filter(p => p.grupoId !== selectedGroupId);
-            if (grupos.length) selectedGroupId = grupos[0].id;
-            else selectedGroupId = null;
+            selectedGroupId = grupos.length ? grupos[0].id : null;
             atualizarListaGrupos();
             desenharMapa();
             scheduleSave();
@@ -566,12 +413,12 @@
         document.querySelector('.cor-preview').style.backgroundColor = e.target.value;
     });
 
-    // ========== MODO MESTRE (clique 5x no título) ==========
+    // ========== MESTRE ==========
     let clickCount = 0, clickTimer;
     document.getElementById('tituloPrincipal').addEventListener('click', () => {
         clickCount++;
         clearTimeout(clickTimer);
-        clickTimer = setTimeout(() => { clickCount = 0; }, 800);
+        clickTimer = setTimeout(() => clickCount = 0, 800);
         if (clickCount === 5) {
             const panel = document.getElementById('mestrePanel');
             panel.style.display = panel.style.display === 'none' ? 'block' : 'none';
@@ -585,10 +432,10 @@
         scheduleSave();
     });
 
-    // ========== ABAS (apenas térreo funcional) ==========
+    // ========== ABAS ==========
     document.querySelectorAll('.tab').forEach(tab => {
         tab.addEventListener('click', () => {
-            if (tab.classList.contains('disabled')) { alert("✦ Esta área ainda está bloqueada."); return; }
+            if (tab.classList.contains('disabled')) { alert("Área bloqueada."); return; }
             document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
             tab.classList.add('active');
             document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
@@ -597,9 +444,11 @@
         });
     });
 
-    // Inicialização: carregar dados e sincronizar periodicamente
+    // Inicialização: carregar dados e depois sincronizar a cada 10s, mas apenas se não houver mudanças locais
     carregarDoServidor();
-    setInterval(carregarDoServidor, 5000);
+    setInterval(() => {
+        if (!modificacaoLocal && !salvando) carregarDoServidor();
+    }, 10000);
 </script>
 </body>
 </html>
